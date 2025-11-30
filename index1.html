@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBuzz</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="h1">
+        <a href="#" class="logo"><i class="fas fa-book"></i> BookBuzz</a>
+
+        <form action="" class="search-form">
+            <input type="search" id="search-box" placeholder="search here....">
+            <label for="search-box" class="search"><i class="fas fa-search"></i></label>
+        </form>
+
+        <div class="icons">
+            <div id="search-btn" class="fas fa-search"></div>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <div id="login-btn" class="fas fa-user"></div>
+        </div>
+    </div>
+
+    <div class="h2">
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#featured">Featured</a>
+            <a href="#arrivals">Arrivals</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+</header>
+
+<!-- BOTTOM NAV FOR MOBILE -->
+<nav class="bottom-navbar">
+    <a href="#home" class="fas fa-home"></a>
+    <a href="#featured" class="fas fa-list"></a>
+    <a href="#arrivals" class="fas fa-tags"></a>
+    <a href="#reviews" class="fas fa-comments"></a>
+    <a href="#contact" class="fas fa-blog"></a>
+</nav>
+
+<!-- LOGIN FORM -->
+<div class="login-form-container">
+    <div id="close-login-btn" class="fas fa-times"></div>
+
+    <form action="">
+        <h3>sign in</h3>
+
+        <span>username</span>
+        <input type="email" class="box" placeholder="enter your email">
+
+        <span>password</span>
+        <input type="password" class="box" placeholder="enter your password">
+
+        <div class="checkbox">
+            <input type="checkbox" id="remember-me">
+            <label for="remember-me">remember me</label>
+        </div>
+
+        <input type="submit" value="sign in" class="btn">
+        <p>forget password ? <a href="#">click here</a></p>
+        <p>don't have an account? <a href="#">create one</a></p>
+    </form>
+</div>
+
+<!-- HOME SECTION -->
+<section class="home" id="home">
+
+    <div class="row">
+
+        <div class="content">
+            <h3>upto 73% off</h3>
+            <p>Discover amazing deals on your favorite books. 
+                shop now and save big!
+            </p>
+            <a href="#" class="btn">Shop now</a>
+        </div>
+
+        <!-- SWIPER BOOK SLIDER -->
+        <div class="swiper books-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide"><img src="./images/book1.webp"></div>
+                <div class="swiper-slide"><img src="./images/book2.avif"></div>
+                <div class="swiper-slide"><img src="./images/shopping.webp"></div>
+                <div class="swiper-slide"><img src="./images/book4.webp"></div>
+                <div class="swiper-slide"><img src="./images/book5.webp"></div>
+                <div class="swiper-slide"><img src="./images/book6.jpg"></div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ICONS SECTION -->
+<section class="icons-container">
+    <div class="icons">
+        <i class="fas fa-lock"></i>
+        <div class="content">
+            <h3>secure payment</h3>
+            <p>100 secure payment</p>
+        </div>
+    </div>
+
+    <div class="icons">
+        <i class="fas fa-redo-alt"></i>
+        <div class="content">
+            <h3>easy returns</h3>
+            <p>10 days returns</p>
+        </div>
+    </div>
+
+    <div class="icons">
+        <i class="fas fa-headset"></i>
+        <div class="content">
+            <h3>24/7 support</h3>
+            <p>call us anytime</p>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED SECTION -->
+<section class="featured" id="featured">
+    <h1 class="heading"><span>featured books</span></h1>
+
+    <div class="swiper featured-slider">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide box">
+                <div class="icons">
+                    <a href="#" class="fas fa-search"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-eye"></a>
+                </div>
+                <div class="image">
+                    <img src="images/book1.webp" alt="">
+                </div>
+                <div class="content">
+                    <h3>featured books</h3>
+                    <div class="price">Rs.325/- <span>Rs.350/-</span></div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <div class="icons">
+                    <a href="#" class="fas fa-search"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-eye"></a>
+                </div>
+                <div class="image">
+                    <img src="images/book2.avif" alt="">
+                </div>
+                <div class="content">
+                    <h3>featured books</h3>
+                    <div class="price">Rs.278/- <span>Rs.305/-</span></div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <div class="icons">
+                    <a href="#" class="fas fa-search"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-eye"></a>
+                </div>
+                <div class="image">
+                    <img src="images/book 8.webp" alt="">
+                </div>
+                <div class="content">
+                    <h3>featured books</h3>
+                    <div class="price">Rs.220/- <span>Rs.280/-</span></div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <div class="icons">
+                    <a href="#" class="fas fa-search"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-eye"></a>
+                </div>
+                <div class="image">
+                    <img src="images/book4.webp" alt="">
+                </div>
+                <div class="content">
+                    <h3>featured books</h3>
+                    <div class="price">Rs.345/- <span>Rs.375/-</span></div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <div class="icons">
+                    <a href="#" class="fas fa-search"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-eye"></a>
+                </div>
+                <div class="image">
+                    <img src="images/book5.webp" alt="">
+                </div>
+                <div class="content">
+                    <h3>featured books</h3>
+                    <div class="price">Rs.525/- <span>Rs.550/-</span></div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <div class="icons">
+                    <a href="#" class="fas fa-search"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-eye"></a>
+                </div>
+                <div class="image">
+                    <img src="images/book7.webp" alt="">
+                </div>
+                <div class="content">
+                    <h3>featured books</h3>
+                    <div class="price">Rs.323/- <span>Rs.350/-</span></div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ARROWS -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+    <form action="">
+        <h3>subscribe for latest updates</h3>
+        <input type="email" placeholder="enter your email" class="box">
+        <input type="submit" value="subscribe" class="btn">
+    </form>
+</section>
+
+<section class="arrivals" id="arrivals">
+
+    <h1 class="heading"><span>new arrivals</span></h1>
+
+    <div class="swiper arrivals-slider">
+        <div class="swiper-wrapper">
+
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="./images/lallan.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="./images/tara.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="./images/shimla.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="./images/coworker.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="./images/never.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="images/book6.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+            <a href="#" class="swiper-slide box">
+                <div class="image">
+                    <img src="./images/ward.jpg" alt="" srcset="">
+                </div>
+                <div class="content">
+                    <h3>new arrivals</h3>
+                    <div class="price">Rs.335/-<span>Rs.350/-</span></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+</section>
+
+<section class="deal">
+
+    <div class="content">
+        <h3>deal of the day</h3>
+        <h1>upto 50% off</h1>
+        <p>Explore exclusive discounts on top-rated books and timeless
+            classics. Hurry before the offer ends!
+        </p>
+        <a href="#"class="btn">shop now</a>
+    </div>
+
+    <div class="image">
+        <img src="./images/deal.png" alt="" srcset="">
+
+    </div>
+
+</section>
+
+<section class="reviews" id="reviews">
+    <h1 class="heading"><span>client's reviews</span></h1>
+    <div class="swiper reviews-slider">
+        <div class="swiper-wrapper">
+        
+            <div class="swiper-slide box">
+                <img src="images/shrishti.jpg" alt="">
+                <h3>srishti chaudhary</h3>
+                <p>Great print quality and beautiful cover. Loved the overall finish!</p>
+                <div class="stars">
+                    <i class="fas-fa-star"></i>
+                     <i class="fas-fa-star"></i>
+                      <i class="fas-fa-star"></i>
+                       <i class="fas-fa-star"></i>
+                        <i class="fas-fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/rithvik.webp" alt="">
+                <h3>Rhithvik Singh</h3>
+                <p>The book arrived in perfect condition- crisp pages and vibrant colors.</p>
+                <div class="stars">
+                    <i class="fas-fa-star"></i>
+                     <i class="fas-fa-star"></i>
+                      <i class="fas-fa-star"></i>
+                       <i class="fas-fa-star"></i>
+                        <i class="fas-fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/manav.jpg" alt="">
+                <h3>Manav Dev</h3>
+                <p>Amazing quality for the price.feels premium and durable.</p>
+                <div class="stars">
+                    <i class="fas-fa-star"></i>
+                     <i class="fas-fa-star"></i>
+                      <i class="fas-fa-star"></i>
+                       <i class="fas-fa-star"></i>
+                        <i class="fas-fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="./images/monika.webp" alt="">
+                <h3>Monika Sharma</h3>
+                <p>Pages are smooth, binding is trong, and the cover looks stunning.</p>
+                <div class="stars">
+                    <i class="fas-fa-star"></i>
+                     <i class="fas-fa-star"></i>
+                      <i class="fas-fa-star"></i>
+                       <i class="fas-fa-star"></i>
+                        <i class="fas-fa-star-half-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- Swiper JS -->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+<!-- FIXED JS -->
+<script>
+
+// SEARCH TOGGLE
+let searchForm = document.querySelector('.search-form');
+
+document.querySelector('#search-btn').onclick = () => {
+    searchForm.classList.toggle('active');
+};
+
+// LOGIN TOGGLE
+let loginForm = document.querySelector('.login-form-container');
+
+document.querySelector('#login-btn').onclick = () => {
+    loginForm.classList.toggle('active');
+};
+
+document.querySelector('#close-login-btn').onclick = () => {
+    loginForm.classList.remove('active');
+};
+
+// STICKY NAV
+window.onscroll = () => {
+    searchForm.classList.remove('active');
+
+    if (window.scrollY > 80) {
+        document.querySelector('.h2').classList.add('active');
+    } else {
+        document.querySelector('.h2').classList.remove('active');
+    }
+};
+
+// HOME SLIDER
+var swiper = new Swiper(".books-slider", {
+    loop: true,
+    centeredSlides: true,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+    },
+    breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 },
+    }
+});
+
+// FEATURED SLIDER
+var swiper2 = new Swiper(".featured-slider", {
+    spaceBetween: 20,
+    loop: true,
+    centeredSlides: true,
+    autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+    },
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+        0: { slidesPerView: 1 },
+        450: { slidesPerView: 2 },
+        768: { slidesPerView: 3 },
+        1024: { slidesPerView: 4 },
+    }
+});
+
+var swiper2 = new Swiper(".arrivals-slider", {
+    spaceBetween: 20,
+    loop: true,
+    centeredSlides: false,
+    autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+    },
+    
+    breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 },
+    }
+});
+var swiper2 = new Swiper(".reviews-slider", {
+    spaceBetween: 20,
+     grabCursor: true,
+    loop: true,
+    centeredSlides: false,
+    autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+    },
+    
+    breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 },
+    }
+});
+s
+</script>
+
+</body>
+</html>
